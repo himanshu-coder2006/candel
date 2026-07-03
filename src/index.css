@@ -1,0 +1,66 @@
+:root {
+  --body-font: "Segoe UI", Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --display-font: "Segoe UI", Inter, ui-sans-serif, system-ui, sans-serif;
+  --serif-font: Georgia, "Times New Roman", serif;
+  --ink: #221915;
+  --muted: #6d625b;
+  --paper: #fff7ec;
+  --panel: #fffdf8;
+  --charcoal: #15110f;
+  --sage: #376c5b;
+  --terracotta: #ef5b2a;
+  --gold: #f0b35d;
+  --line: rgba(34, 25, 21, 0.12);
+  --shadow-sm: 0 12px 30px rgba(34, 25, 21, 0.08);
+  --shadow-md: 0 24px 58px rgba(21, 17, 15, 0.18);
+  font-family: var(--body-font);
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 100%;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  overscroll-behavior-x: none;
+  background: var(--paper);
+}
+
+body {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 100svh;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100svh;
+  overflow-x: hidden;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid rgba(255, 255, 255, 0.78);
+  outline-offset: 3px;
+}
